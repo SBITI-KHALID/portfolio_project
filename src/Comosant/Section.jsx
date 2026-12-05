@@ -6,7 +6,7 @@ export default function Section(props){
     const handleDownload = () => {
         const link = document.createElement('a');
         link.href = `${process.env.PUBLIC_URL}/CV_KHALID_SBITI.pdf`;
-        link.download = 'CV_KHALID_SBITI.pdf';
+        link.download = 'cv.pdf';
         link.click();
         
     };
